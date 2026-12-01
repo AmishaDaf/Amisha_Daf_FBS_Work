@@ -7,3 +7,6 @@ try:
         raise Exception('You entered wrong inout in number 2')
 except Exception as e:
     print(e)
+
+
+
