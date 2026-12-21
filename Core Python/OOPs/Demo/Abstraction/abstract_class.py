@@ -64,6 +64,6 @@ h1 = Hr(12, 'Gauri', 150000, 2000)
 d1 = Developer(14, 'Vedika', 200000, 3000)
 # e1.calSal()
 h1.calSal()
-# d1.calSal()
+d1.calSal()
 
 
